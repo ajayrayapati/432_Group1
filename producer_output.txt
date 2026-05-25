@@ -1,0 +1,8 @@
+2026/05/25 13:28:44 Starting purchase event generator...
+2026/05/25 13:28:44 Target: 500 events/sec, Duration: 5m0s
+2026/05/25 13:28:44 Kafka broker: localhost:9092
+2026/05/25 13:28:49 Generated: 5 events | Errors: 0 | Rate: 1.0 evt/sec
+2026/05/25 13:28:54 Generated: 10 events | Errors: 0 | Rate: 2.0 evt/sec
+2026/05/25 13:29:00 Generated: 16 events | Errors: 0 | Rate: 3.2 evt/sec
+2026/05/25 13:29:07 Generated: 23 events | Errors: 0 | Rate: 4.6 evt/sec
+2026/05/25 13:29:10 Generated: 26 events | Errors: 0 | Rate: 5.2 evt/sec

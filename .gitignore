@@ -1,0 +1,47 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+vendor/
+go.sum
+
+# Build artifacts
+*.exe
+*.o
+*.a
+*.so
+*.dylib
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Docker volumes (don't commit data)
+clickhouse-data/
+redis-data/
+prometheus-data/
+grafana-data/
+
+# Binaries
+cmd/producer/producer
+cmd/cart-producer/cart-producer
+cmd/stock-producer/stock-producer
+cmd/multi-processor/multi-processor

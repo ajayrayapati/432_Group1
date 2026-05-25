@@ -1,0 +1,591 @@
+- generic [ref=e8]:
+  - link "Skip to main content" [ref=e9] [cursor=pointer]:
+    - /url: "#pageContent"
+    - generic [ref=e10]: Skip to main content
+  - generic [ref=e11]:
+    - generic [ref=e12]:
+      - generic [ref=e13]:
+        - link "Grafana" [ref=e14] [cursor=pointer]:
+          - /url: /
+          - img "Grafana" [ref=e15]
+        - generic [ref=e16]: Grafana
+      - button "Undock menu" [ref=e17] [cursor=pointer]:
+        - img [ref=e18]
+      - button "Close menu" [ref=e20] [cursor=pointer]:
+        - img [ref=e21]
+    - navigation [ref=e23]:
+      - list "Navigation" [ref=e27]:
+        - listitem [ref=e28]:
+          - link "Home" [ref=e32] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e34]:
+              - img [ref=e35]
+              - paragraph [ref=e37]: Home
+        - listitem [ref=e38]:
+          - generic [ref=e39]:
+            - link "Bookmarks" [ref=e42] [cursor=pointer]:
+              - /url: /bookmarks
+              - generic [ref=e44]:
+                - img [ref=e45]
+                - paragraph [ref=e47]: Bookmarks
+            - 'button "Expand section: Bookmarks" [ref=e49] [cursor=pointer]':
+              - img [ref=e50]
+        - listitem [ref=e52]:
+          - generic [ref=e53]:
+            - link "Starred" [ref=e56] [cursor=pointer]:
+              - /url: /dashboards?starred
+              - generic [ref=e58]:
+                - img [ref=e59]
+                - paragraph [ref=e61]: Starred
+            - 'button "Expand section: Starred" [ref=e63] [cursor=pointer]':
+              - img [ref=e64]
+        - listitem [ref=e66]:
+          - generic [ref=e67]:
+            - link "Dashboards" [ref=e70] [cursor=pointer]:
+              - /url: /dashboards
+              - generic [ref=e72]:
+                - img [ref=e73]
+                - paragraph [ref=e75]: Dashboards
+            - 'button "Expand section: Dashboards" [ref=e77] [cursor=pointer]':
+              - img [ref=e78]
+        - listitem [ref=e80]:
+          - link "Explore" [ref=e84] [cursor=pointer]:
+            - /url: /explore
+            - generic [ref=e86]:
+              - img [ref=e87]
+              - paragraph [ref=e89]: Explore
+        - listitem [ref=e90]:
+          - generic [ref=e91]:
+            - link "Drilldown" [ref=e94] [cursor=pointer]:
+              - /url: /drilldown
+              - generic [ref=e96]:
+                - img [ref=e97]
+                - paragraph [ref=e102]: Drilldown
+            - 'button "Expand section: Drilldown" [ref=e104] [cursor=pointer]':
+              - img [ref=e105]
+        - listitem [ref=e107]:
+          - generic [ref=e108]:
+            - link "Alerting" [ref=e111] [cursor=pointer]:
+              - /url: /alerting
+              - generic [ref=e113]:
+                - img [ref=e114]
+                - paragraph [ref=e116]: Alerting
+            - 'button "Expand section: Alerting" [ref=e118] [cursor=pointer]':
+              - img [ref=e119]
+        - listitem [ref=e121]:
+          - generic [ref=e122]:
+            - link "Connections" [ref=e125] [cursor=pointer]:
+              - /url: /connections
+              - generic [ref=e127]:
+                - img [ref=e128]
+                - paragraph [ref=e130]: Connections
+            - 'button "Expand section: Connections" [ref=e132] [cursor=pointer]':
+              - img [ref=e133]
+        - listitem [ref=e135]:
+          - generic [ref=e136]:
+            - link "Administration" [ref=e139] [cursor=pointer]:
+              - /url: /admin
+              - generic [ref=e141]:
+                - img [ref=e142]
+                - paragraph [ref=e144]: Administration
+            - 'button "Expand section: Administration" [ref=e146] [cursor=pointer]':
+              - img [ref=e147]
+  - banner [ref=e149]:
+    - generic [ref=e150]:
+      - navigation "Breadcrumbs" [ref=e152]:
+        - list [ref=e153]:
+          - listitem [ref=e154]:
+            - link "Dashboards" [ref=e155] [cursor=pointer]:
+              - /url: /dashboards
+            - img [ref=e157]
+          - listitem [ref=e159]:
+            - link "Purchase Analytics - Real-Time Flash Sales" [ref=e160] [cursor=pointer]:
+              - /url: /d/purchase-analytics/purchase-analytics-real-time-flash-sales?orgId=1&from=now-6h&to=now&timezone=browser
+            - img [ref=e162]
+          - listitem [ref=e164]:
+            - generic "Edit panel" [ref=e165]
+      - generic [ref=e166]:
+        - generic [ref=e168]:
+          - img [ref=e170]
+          - button "Search..." [ref=e172] [cursor=pointer]
+          - generic [ref=e174]: ctrl+k
+        - button "New" [ref=e175] [cursor=pointer]:
+          - img [ref=e176]
+          - img [ref=e178]
+        - button "Help" [ref=e181] [cursor=pointer]:
+          - img [ref=e182]
+        - button "Profile" [ref=e185] [cursor=pointer]:
+          - img "User avatar" [ref=e186]
+    - generic [ref=e191]:
+      - button "Back to dashboard" [ref=e193] [cursor=pointer]:
+        - img [ref=e194]
+        - generic [ref=e196]: Back to dashboard
+      - button "Discard panel changes" [ref=e198] [cursor=pointer]:
+        - generic [ref=e199]: Discard panel changes
+      - generic [ref=e201]:
+        - button "Save" [ref=e202] [cursor=pointer]:
+          - generic [ref=e203]: Save
+        - button "More save options" [ref=e204] [cursor=pointer]:
+          - img [ref=e205]
+  - main [ref=e209]:
+    - log [ref=e210]
+    - generic [ref=e213]:
+      - generic [ref=e215]:
+        - generic [ref=e217]:
+          - generic [ref=e219]:
+            - generic [ref=e220]:
+              - button "Move 3h backward" [ref=e221] [cursor=pointer]:
+                - img [ref=e222]
+              - 'button "Time range selected: Last 6 hours" [ref=e224] [cursor=pointer]':
+                - img [ref=e225]
+                - generic [ref=e229]: Last 6 hours
+                - img [ref=e230]
+              - button "Move time range forwards" [ref=e232] [cursor=pointer]:
+                - img [ref=e233]
+              - button "Zoom out time range" [ref=e235] [cursor=pointer]:
+                - img [ref=e236]
+            - generic [ref=e238]:
+              - button "Refresh" [ref=e239] [cursor=pointer]:
+                - img [ref=e240]
+                - generic [ref=e242]: Refresh
+              - button "Auto refresh turned off. Choose refresh time interval" [ref=e243] [cursor=pointer]:
+                - img [ref=e244]
+          - generic [ref=e247]:
+            - generic [ref=e248] [cursor=pointer]: Table view
+            - generic [ref=e249]:
+              - switch "Toggle table view" [ref=e250]
+              - generic "Table view" [ref=e251] [cursor=pointer]:
+                - img [ref=e252]
+        - generic [ref=e254]:
+          - region "Top Products by Revenue" [ref=e260]:
+            - generic [ref=e261]:
+              - button "Panel status" [ref=e263] [cursor=pointer]:
+                - img [ref=e264]
+              - heading "Top Products by Revenue" [level=2] [ref=e267]
+            - generic [ref=e270]: No data
+          - separator "Pane resize widget" [ref=e271]
+          - generic [ref=e273]:
+            - tablist [ref=e275]:
+              - tab "Queries1" [selected] [ref=e277] [cursor=pointer]:
+                - img [ref=e278]
+                - text: Queries1
+              - tab "Transformations0" [ref=e281] [cursor=pointer]:
+                - img [ref=e282]
+                - text: Transformations0
+            - generic [ref=e289]:
+              - generic [ref=e291]:
+                - generic [ref=e292]: Data source
+                - generic [ref=e297] [cursor=pointer]:
+                  - img "ClickHouse logo" [ref=e299]
+                  - textbox "Select a data source" [ref=e300]:
+                    - /placeholder: ClickHouse
+                  - img [ref=e302]
+                - button "Open data source help" [ref=e305] [cursor=pointer]:
+                  - img [ref=e306]
+                - generic [ref=e311]:
+                  - button "Expand query row" [ref=e312] [cursor=pointer]:
+                    - img [ref=e313]
+                  - generic [ref=e316] [cursor=pointer]: Query options
+                  - generic [ref=e317]: MD = auto = 874
+                  - generic [ref=e318]: Interval = 20s
+                - button "Query inspector button" [ref=e320] [cursor=pointer]:
+                  - generic [ref=e321]: Query inspector
+              - generic "Query editor row" [ref=e323]:
+                - generic [ref=e324]:
+                  - generic [ref=e326]:
+                    - generic [ref=e327]:
+                      - button "Collapse query row" [expanded] [ref=e328] [cursor=pointer]:
+                        - img [ref=e329]
+                      - generic [ref=e331]:
+                        - button "Query editor row title A" [ref=e332] [cursor=pointer]:
+                          - generic [ref=e333]: A
+                        - emphasis [ref=e334]: (ClickHouse)
+                    - generic [ref=e335]:
+                      - button "Duplicate query" [ref=e337] [cursor=pointer]:
+                        - img [ref=e338]
+                      - button "Hide response" [ref=e341] [cursor=pointer]:
+                        - img [ref=e342]
+                      - button "Remove query" [ref=e345] [cursor=pointer]:
+                        - img [ref=e346]
+                      - button "Drag and drop to reorder" [ref=e348]:
+                        - img "Drag and drop to reorder" [ref=e349]
+                  - generic [ref=e352]:
+                    - generic [ref=e353]:
+                      - generic [ref=e354]:
+                        - generic [ref=e355]:
+                          - text: Editor Type
+                          - img [ref=e356]
+                        - radiogroup [ref=e358]:
+                          - generic [ref=e359]:
+                            - radio "SQL Editor" [ref=e360] [cursor=pointer]
+                            - generic [ref=e361] [cursor=pointer]: SQL Editor
+                          - generic [ref=e362]:
+                            - radio "Query Builder" [checked] [ref=e363] [cursor=pointer]
+                            - generic [ref=e364] [cursor=pointer]: Query Builder
+                      - button "Run Query" [ref=e365] [cursor=pointer]:
+                        - generic [ref=e366]: Run Query
+                    - generic [ref=e367]:
+                      - generic [ref=e369]:
+                        - generic [ref=e370]:
+                          - text: Database
+                          - img [ref=e371]
+                        - generic [ref=e373] [cursor=pointer]:
+                          - log [ref=e375]
+                          - generic [ref=e376]:
+                            - generic [ref=e377]:
+                              - generic [ref=e378]: flashsale
+                              - combobox [ref=e380]
+                            - img [ref=e382]
+                        - generic [ref=e384]:
+                          - text: Table
+                          - img [ref=e385]
+                        - generic [ref=e387] [cursor=pointer]:
+                          - log [ref=e389]
+                          - generic [ref=e390]:
+                            - generic [ref=e391]:
+                              - generic [ref=e392]: <select table>
+                              - combobox [ref=e394]
+                            - img [ref=e396]
+                      - generic [ref=e399]:
+                        - generic [ref=e400]:
+                          - text: Query Type
+                          - img [ref=e401]
+                        - radiogroup [ref=e403]:
+                          - generic [ref=e404]:
+                            - radio "Table" [checked] [ref=e405] [cursor=pointer]
+                            - generic [ref=e406] [cursor=pointer]: Table
+                          - generic [ref=e407]:
+                            - radio "Logs" [ref=e408] [cursor=pointer]
+                            - generic [ref=e409] [cursor=pointer]: Logs
+                          - generic [ref=e410]:
+                            - radio "Time Series" [ref=e411] [cursor=pointer]
+                            - generic [ref=e412] [cursor=pointer]: Time Series
+                          - generic [ref=e413]:
+                            - radio "Traces" [ref=e414] [cursor=pointer]
+                            - generic [ref=e415] [cursor=pointer]: Traces
+                      - generic [ref=e416]:
+                        - generic [ref=e417]:
+                          - generic [ref=e418]:
+                            - text: Builder Mode
+                            - img [ref=e419]
+                          - radiogroup [ref=e421]:
+                            - generic [ref=e422]:
+                              - radio "Simple" [checked] [ref=e423] [cursor=pointer]
+                              - generic [ref=e424] [cursor=pointer]: Simple
+                            - generic [ref=e425]:
+                              - radio "Aggregate" [ref=e426] [cursor=pointer]
+                              - generic [ref=e427] [cursor=pointer]: Aggregate
+                        - generic [ref=e428]:
+                          - generic [ref=e429]:
+                            - text: Columns
+                            - img [ref=e430]
+                          - generic [ref=e433] [cursor=pointer]:
+                            - log [ref=e435]
+                            - generic [ref=e436]:
+                              - generic [ref=e437]:
+                                - generic [ref=e438]: Choose
+                                - combobox [ref=e440]
+                              - img [ref=e442]
+                        - generic [ref=e444]:
+                          - generic [ref=e445]:
+                            - text: Limit
+                            - img [ref=e446]
+                          - spinbutton [ref=e450]: "1000"
+                        - generic [ref=e451]:
+                          - generic [ref=e452]:
+                            - text: Filters
+                            - img [ref=e453]
+                          - button "Filter" [ref=e455] [cursor=pointer]:
+                            - img [ref=e456]
+                            - generic [ref=e458]: Filter
+                      - generic [ref=e460]:
+                        - text: SQL Preview
+                        - img [ref=e461]
+                    - generic [ref=e464]:
+                      - img [ref=e466]
+                      - generic [ref=e468]: "error querying the database: sendQuery: [HTTP 400] response body: \"Code: 62. DB::Exception: Empty query. (SYNTAX_ERROR) (version 26.5.1.882 (official build)) \""
+              - generic [ref=e469]:
+                - button "Add query" [ref=e470] [cursor=pointer]:
+                  - img [ref=e471]
+                  - generic [ref=e473]: Add query
+                - button "Expression" [ref=e474] [cursor=pointer]:
+                  - img [ref=e475]
+                  - generic [ref=e477]: Expression
+      - separator "Pane resize widget" [ref=e478]
+      - generic [ref=e479]:
+        - generic [ref=e480]:
+          - generic [ref=e481]:
+            - img "Table" [ref=e482]
+            - heading "Table" [level=3] [ref=e483]
+            - button "Change visualization" [ref=e484] [cursor=pointer]:
+              - generic [ref=e485]: Change
+          - generic [ref=e486]:
+            - button "Show only overrides" [ref=e487] [cursor=pointer]:
+              - img [ref=e488]
+            - button "Search options" [ref=e490] [cursor=pointer]:
+              - img [ref=e491]
+        - generic [ref=e494]:
+          - generic [ref=e495]:
+            - generic [ref=e496] [cursor=pointer]:
+              - heading "Panel options" [level=6] [ref=e497]
+              - button "Collapse Panel options category" [expanded] [ref=e498]:
+                - img [ref=e499]
+            - generic [ref=e501]:
+              - generic "Panel options Title field property editor" [ref=e502]:
+                - generic [ref=e506]: Title
+                - textbox "Title" [ref=e511]: Top Products by Revenue
+              - generic "Panel options Description field property editor" [ref=e512]:
+                - generic [ref=e516]: Description
+                - textbox "Description" [ref=e519]
+              - generic "Panel options Transparent background field property editor" [ref=e520]:
+                - generic [ref=e524]: Transparent background
+                - generic [ref=e527]:
+                  - switch "Transparent background" [ref=e528]
+                  - img [ref=e530] [cursor=pointer]
+              - generic [ref=e533] [cursor=pointer]:
+                - heading "Panel links" [level=6] [ref=e534]
+                - button "Expand Panel links category" [ref=e535]:
+                  - img [ref=e536]
+              - generic [ref=e539] [cursor=pointer]:
+                - heading "Repeat options" [level=6] [ref=e540]
+                - button "Expand Repeat options category" [ref=e541]:
+                  - img [ref=e542]
+              - generic [ref=e545] [cursor=pointer]:
+                - heading "Show / hide rules" [level=6] [ref=e546]:
+                  - generic [ref=e547]:
+                    - generic [ref=e548]: Show / hide rules
+                    - img [ref=e549]
+                - img [ref=e551]
+          - generic [ref=e553]:
+            - generic [ref=e554] [cursor=pointer]:
+              - heading "Table" [level=6] [ref=e555]
+              - button "Collapse Table category" [expanded] [ref=e556]:
+                - img [ref=e557]
+            - generic "Table" [ref=e559]:
+              - generic "Table Show table header field property editor" [ref=e560]:
+                - generic [ref=e564]: Show table header
+                - generic [ref=e567]:
+                  - switch "Show table header" [checked] [ref=e568]
+                  - img [ref=e570] [cursor=pointer]
+              - generic "Table Frozen columns field property editor" [ref=e572]:
+                - generic [ref=e575]:
+                  - generic [ref=e576]: Frozen columns
+                  - generic [ref=e577]: Columns are frozen from the left side of the table
+                - spinbutton "Frozen columns Columns are frozen from the left side of the table" [ref=e582]
+              - generic "Table Cell height field property editor" [ref=e583]:
+                - generic [ref=e587]: Cell height
+                - radiogroup [ref=e590]:
+                  - generic [ref=e591]:
+                    - radio "Small" [ref=e592] [cursor=pointer]
+                    - generic [ref=e593] [cursor=pointer]: Small
+                  - generic [ref=e594]:
+                    - radio "Medium" [ref=e595] [cursor=pointer]
+                    - generic [ref=e596] [cursor=pointer]: Medium
+                  - generic [ref=e597]:
+                    - radio "Large" [checked] [active] [ref=e598] [cursor=pointer]
+                    - generic [ref=e599] [cursor=pointer]: Large
+              - generic "Table Max row height field property editor" [ref=e600]:
+                - generic [ref=e604]: Max row height
+                - spinbutton "Max row height" [ref=e609]
+              - generic "Table Enable pagination field property editor" [ref=e610]:
+                - generic [ref=e614]: Enable pagination
+                - generic [ref=e617]:
+                  - switch "Enable pagination Enable pagination field property editor" [ref=e618]
+                  - generic "Enable pagination field property editor" [ref=e619] [cursor=pointer]:
+                    - img [ref=e620]
+              - generic "Table Minimum column width field property editor" [ref=e622]:
+                - generic [ref=e625]:
+                  - generic [ref=e626]: Minimum column width
+                  - generic [ref=e627]: The minimum width for column auto resizing
+                - spinbutton "Minimum column width The minimum width for column auto resizing" [ref=e632]
+              - generic "Table Column width field property editor" [ref=e633]:
+                - generic [ref=e637]: Column width
+                - spinbutton "Column width" [ref=e642]
+              - generic "Table Column alignment field property editor" [ref=e643]:
+                - generic [ref=e647]: Column alignment
+                - radiogroup [ref=e650]:
+                  - generic [ref=e651]:
+                    - radio "Auto" [checked] [ref=e652] [cursor=pointer]
+                    - generic [ref=e653] [cursor=pointer]: Auto
+                  - generic [ref=e654]:
+                    - radio "Left" [ref=e655] [cursor=pointer]
+                    - generic [ref=e656] [cursor=pointer]: Left
+                  - generic [ref=e657]:
+                    - radio "Center" [ref=e658] [cursor=pointer]
+                    - generic [ref=e659] [cursor=pointer]: Center
+                  - generic [ref=e660]:
+                    - radio "Right" [ref=e661] [cursor=pointer]
+                    - generic [ref=e662] [cursor=pointer]: Right
+              - generic "Table Wrap text field property editor" [ref=e663]:
+                - generic [ref=e667]: Wrap text
+                - generic [ref=e670]:
+                  - switch "Wrap text" [ref=e671]
+                  - img [ref=e673] [cursor=pointer]
+              - generic "Table Wrap header text field property editor" [ref=e675]:
+                - generic [ref=e679]: Wrap header text
+                - generic [ref=e682]:
+                  - switch "Wrap header text" [ref=e683]
+                  - img [ref=e685] [cursor=pointer]
+              - generic "Table Column filter field property editor" [ref=e687]:
+                - generic [ref=e690]:
+                  - generic [ref=e691]: Column filter
+                  - generic [ref=e692]: Enables/disables field filters in table
+                - generic [ref=e695]:
+                  - switch "Column filter Enables/disables field filters in table" [ref=e696]
+                  - img [ref=e698] [cursor=pointer]
+          - generic [ref=e700]:
+            - generic [ref=e701] [cursor=pointer]:
+              - heading "Table footer" [level=6] [ref=e702]
+              - button "Collapse Table footer category" [expanded] [ref=e703]:
+                - img [ref=e704]
+            - generic "Table" [ref=e706]:
+              - generic "Table footer Calculation field property editor" [ref=e707]:
+                - generic [ref=e710]:
+                  - generic [ref=e711]: Calculation
+                  - generic [ref=e712]: Choose a reducer function / calculation
+                - generic [ref=e717]:
+                  - combobox "Calculation Choose a reducer function / calculation" [ref=e718] [cursor=pointer]
+                  - img [ref=e720]
+          - generic [ref=e722]:
+            - generic [ref=e723] [cursor=pointer]:
+              - heading "Cell options" [level=6] [ref=e724]
+              - button "Collapse Cell options category" [expanded] [ref=e725]:
+                - img [ref=e726]
+            - generic [ref=e728]:
+              - generic "Cell options Cell type field property editor" [ref=e729]:
+                - generic [ref=e733]: Cell type
+                - generic [ref=e741]:
+                  - combobox "Cell type" [ref=e742] [cursor=pointer]: Auto
+                  - generic:
+                    - img
+              - generic "Cell options Cell value inspect field property editor" [ref=e743]:
+                - generic [ref=e746]:
+                  - generic [ref=e747]: Cell value inspect
+                  - generic [ref=e748]: Enable cell value inspection in a modal window
+                - generic [ref=e751]:
+                  - switch "Cell value inspect Enable cell value inspection in a modal window" [ref=e752]
+                  - img [ref=e754] [cursor=pointer]
+              - generic "Cell options Tooltip from field field property editor" [ref=e756]:
+                - generic [ref=e759]:
+                  - generic [ref=e760]: Tooltip from field
+                  - generic [ref=e761]: Render a cell from a field (hidden or visible) in a tooltip
+                - generic [ref=e765]:
+                  - combobox "Tooltip from field Render a cell from a field (hidden or visible) in a tooltip" [ref=e766] [cursor=pointer]
+                  - generic:
+                    - img
+              - generic "Cell options Styling from field field property editor" [ref=e767]:
+                - generic [ref=e770]:
+                  - generic [ref=e771]: Styling from field
+                  - generic [ref=e772]: A field containing JSON objects with CSS properties
+                - generic [ref=e776]:
+                  - combobox "Styling from field A field containing JSON objects with CSS properties" [ref=e777] [cursor=pointer]
+                  - generic:
+                    - img
+          - generic [ref=e778]:
+            - generic [ref=e779] [cursor=pointer]:
+              - heading "Standard options" [level=6] [ref=e780]
+              - button "Collapse Standard options category" [expanded] [ref=e781]:
+                - img [ref=e782]
+            - generic [ref=e784]:
+              - generic "Standard options Unit field property editor" [ref=e785]:
+                - generic [ref=e789]: Unit
+                - generic [ref=e795]:
+                  - textbox "Unit" [ref=e796]:
+                    - /placeholder: Choose
+                  - img [ref=e799]
+              - generic "Standard options Min field property editor" [ref=e801]:
+                - generic [ref=e804]:
+                  - generic [ref=e805]: Min
+                  - generic [ref=e806]: Leave empty to calculate based on all values
+                - spinbutton "Min Leave empty to calculate based on all values" [ref=e811]
+              - generic "Standard options Max field property editor" [ref=e812]:
+                - generic [ref=e815]:
+                  - generic [ref=e816]: Max
+                  - generic [ref=e817]: Leave empty to calculate based on all values
+                - spinbutton "Max Leave empty to calculate based on all values" [ref=e822]
+              - generic "Standard options Field min/max field property editor" [ref=e823]:
+                - generic [ref=e826]:
+                  - generic [ref=e827]: Field min/max
+                  - generic [ref=e828]: Calculate min max per field
+                - generic [ref=e831]:
+                  - switch "Field min/max Calculate min max per field" [ref=e832]
+                  - img [ref=e834] [cursor=pointer]
+              - generic "Standard options Decimals field property editor" [ref=e836]:
+                - generic [ref=e840]: Decimals
+                - spinbutton "Decimals" [ref=e845]
+              - generic "Standard options Display name field property editor" [ref=e846]:
+                - generic [ref=e849]:
+                  - generic [ref=e850]: Display name
+                  - generic [ref=e851]: Change the field or series name
+                - textbox "Display name Change the field or series name" [ref=e856]:
+                  - /placeholder: none
+              - generic "Standard options Color scheme field property editor" [ref=e857]:
+                - generic [ref=e861]: Color scheme
+                - generic [ref=e864] [cursor=pointer]:
+                  - log [ref=e866]
+                  - generic [ref=e867]:
+                    - generic [ref=e868]:
+                      - generic [ref=e977]: From thresholds (by value)
+                      - combobox "Color scheme" [ref=e871]
+                    - img [ref=e873]
+              - generic "Standard options No value field property editor" [ref=e875]:
+                - generic [ref=e878]:
+                  - generic [ref=e879]: No value
+                  - generic [ref=e880]: What to show when there is no value
+                - textbox "No value What to show when there is no value" [ref=e885]:
+                  - /placeholder: No rows
+          - generic [ref=e886]:
+            - generic [ref=e887] [cursor=pointer]:
+              - heading "Data links and actions" [level=6] [ref=e888]
+              - button "Collapse Data links and actions category" [expanded] [ref=e889]:
+                - img [ref=e890]
+            - generic [ref=e892]:
+              - generic "Data links and actions Data links field property editor" [ref=e893]:
+                - generic [ref=e897]: Data links
+                - button "Add link" [ref=e901] [cursor=pointer]:
+                  - img [ref=e902]
+                  - generic [ref=e904]: Add link
+              - generic "Data links and actions Actions field property editor" [ref=e905]:
+                - generic [ref=e909]: Actions
+                - button "Add action" [ref=e913] [cursor=pointer]:
+                  - img [ref=e914]
+                  - generic [ref=e916]: Add action
+          - generic [ref=e917]:
+            - generic [ref=e918] [cursor=pointer]:
+              - heading "Value mappings" [level=6] [ref=e919]
+              - button "Collapse Value mappings category" [expanded] [ref=e920]:
+                - img [ref=e921]
+            - generic "Value mappings Value mappings field property editor" [ref=e924]:
+              - generic [ref=e927]:
+                - table:
+                  - rowgroup
+                - button "Add value mappings" [ref=e928] [cursor=pointer]:
+                  - generic [ref=e930]: Add value mappings
+          - generic [ref=e931]:
+            - generic [ref=e932] [cursor=pointer]:
+              - heading "Thresholds" [level=6] [ref=e933]
+              - button "Collapse Thresholds category" [expanded] [ref=e934]:
+                - img [ref=e935]
+            - generic "Thresholds" [ref=e937]:
+              - generic "Thresholds Thresholds field property editor" [ref=e938]:
+                - generic [ref=e941]:
+                  - button "Add threshold" [ref=e942] [cursor=pointer]:
+                    - img [ref=e943]
+                    - generic [ref=e945]: Add threshold
+                  - generic [ref=e949]:
+                    - button "green color" [ref=e953] [cursor=pointer]
+                    - textbox "Threshold 1" [disabled] [ref=e954]: Base
+                  - generic [ref=e955]:
+                    - generic [ref=e957]:
+                      - generic [ref=e958]: Thresholds mode
+                      - generic [ref=e959]: Percentage means thresholds relative to min & max
+                    - radiogroup [ref=e960]:
+                      - generic [ref=e961]:
+                        - radio "Absolute" [checked] [ref=e962] [cursor=pointer]
+                        - generic "Pick thresholds based on the absolute values" [ref=e963] [cursor=pointer]: Absolute
+                      - generic [ref=e964]:
+                        - radio "Percentage" [ref=e965] [cursor=pointer]
+                        - generic "Pick threshold based on the percent between min/max" [ref=e966] [cursor=pointer]: Percentage
+          - button "Add field override" [ref=e968] [cursor=pointer]:
+            - img [ref=e969]
+            - generic [ref=e971]: Add field override

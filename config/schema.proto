@@ -1,0 +1,128 @@
+syntax = "proto3";
+
+package flashsale;
+
+option go_package = "flashsale/events";
+
+// Purchase event - when a customer buys an item
+message PurchaseEvent {
+  string event_id = 1;
+  int64 timestamp_ms = 2;
+  string product_id = 3;
+  string category = 4;
+  double price_usd = 5;
+  int32 quantity = 6;
+  string user_id = 7;
+  string session_id = 8;
+  string region = 9;
+  string currency_original = 10;
+  double price_original = 11;
+}
+
+// Cart event - when customer adds/removes items from cart
+message CartEvent {
+  string event_id = 1;
+  int64 timestamp_ms = 2;
+  string product_id = 3;
+  string user_id = 4;
+  string session_id = 5;
+  CartAction action = 6;
+  int32 quantity = 7;
+  double price_usd = 8;
+
+  enum CartAction {
+    UNKNOWN = 0;
+    ADD = 1;
+    REMOVE = 2;
+    UPDATE = 3;
+    ABANDON = 4;
+  }
+}
+
+// Inventory event - stock level changes
+message InventoryEvent {
+  string event_id = 1;
+  int64 timestamp_ms = 2;
+  string product_id = 3;
+  int32 stock_before = 4;
+  int32 stock_after = 5;
+  InventorySource source = 6;
+  string warehouse_id = 7;
+
+  enum InventorySource {
+    UNKNOWN = 0;
+    PURCHASE = 1;
+    RETURN = 2;
+    RESTOCK = 3;
+    ERP = 4;
+  }
+}
+
+// Payment event - transaction processing
+message PaymentEvent {
+  string event_id = 1;
+  int64 timestamp_ms = 2;
+  string order_id = 3;
+  string user_id = 4;
+  double amount_usd = 5;
+  PaymentStatus status = 6;
+  PaymentMethod method = 7;
+  string processor_id = 8;
+
+  enum PaymentStatus {
+    UNKNOWN = 0;
+    PENDING = 1;
+    APPROVED = 2;
+    DECLINED = 3;
+    ERROR = 4;
+  }
+
+  enum PaymentMethod {
+    UNKNOWN_METHOD = 0;
+    CREDIT_CARD = 1;
+    DEBIT_CARD = 2;
+    PAYPAL = 3;
+    APPLE_PAY = 4;
+    GOOGLE_PAY = 5;
+  }
+}
+
+// Fraud signal event - suspicious activity detected
+message FraudSignalEvent {
+  string event_id = 1;
+  int64 timestamp_ms = 2;
+  string user_id = 3;
+  string entity_type = 4;  // "user", "ip", "device"
+  string entity_value = 5;  // actual value of entity
+  FraudRiskLevel risk_level = 6;
+  string rule_triggered = 7;
+  double risk_score = 8;
+
+  enum FraudRiskLevel {
+    UNKNOWN = 0;
+    LOW = 1;
+    MEDIUM = 2;
+    HIGH = 3;
+    CRITICAL = 4;
+  }
+}
+
+// Wrapper message for any event type
+message Event {
+  oneof event_type {
+    PurchaseEvent purchase = 1;
+    CartEvent cart = 2;
+    InventoryEvent inventory = 3;
+    PaymentEvent payment = 4;
+    FraudSignalEvent fraud = 5;
+  }
+  string source_system = 6;
+  int64 server_timestamp_ms = 7;
+}
+
+// Batch for efficient transport
+message EventBatch {
+  repeated Event events = 1;
+  string batch_id = 2;
+  int64 batch_timestamp_ms = 3;
+}

@@ -1,0 +1,241 @@
+- generic [ref=e7]:
+  - generic [ref=e8]:
+    - link "Skip to main content" [ref=e9] [cursor=pointer]:
+      - /url: "#pageContent"
+      - generic [ref=e10]: Skip to main content
+    - generic [ref=e11]:
+      - generic [ref=e12]:
+        - generic [ref=e13]:
+          - link "Grafana" [ref=e14] [cursor=pointer]:
+            - /url: /
+            - img "Grafana" [ref=e15]
+          - generic [ref=e16]: Grafana
+        - button "Undock menu" [ref=e17] [cursor=pointer]:
+          - img [ref=e18]
+        - button "Close menu" [ref=e20] [cursor=pointer]:
+          - img [ref=e21]
+      - navigation [ref=e23]:
+        - list "Navigation" [ref=e27]:
+          - listitem [ref=e28]:
+            - link "Home" [ref=e32] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e34]:
+                - img [ref=e35]
+                - paragraph [ref=e37]: Home
+          - listitem [ref=e38]:
+            - generic [ref=e39]:
+              - link "Bookmarks" [ref=e42] [cursor=pointer]:
+                - /url: /bookmarks
+                - generic [ref=e44]:
+                  - img [ref=e45]
+                  - paragraph [ref=e47]: Bookmarks
+              - 'button "Expand section: Bookmarks" [ref=e49] [cursor=pointer]':
+                - img [ref=e50]
+          - listitem [ref=e52]:
+            - generic [ref=e53]:
+              - link "Starred" [ref=e56] [cursor=pointer]:
+                - /url: /dashboards?starred
+                - generic [ref=e58]:
+                  - img [ref=e59]
+                  - paragraph [ref=e61]: Starred
+              - 'button "Expand section: Starred" [ref=e63] [cursor=pointer]':
+                - img [ref=e64]
+          - listitem [ref=e66]:
+            - generic [ref=e67]:
+              - link "Dashboards" [ref=e70] [cursor=pointer]:
+                - /url: /dashboards
+                - generic [ref=e72]:
+                  - img [ref=e73]
+                  - paragraph [ref=e75]: Dashboards
+              - 'button "Expand section: Dashboards" [ref=e77] [cursor=pointer]':
+                - img [ref=e78]
+          - listitem [ref=e80]:
+            - link "Explore" [ref=e84] [cursor=pointer]:
+              - /url: /explore
+              - generic [ref=e86]:
+                - img [ref=e87]
+                - paragraph [ref=e89]: Explore
+          - listitem [ref=e90]:
+            - generic [ref=e91]:
+              - link "Drilldown" [ref=e94] [cursor=pointer]:
+                - /url: /drilldown
+                - generic [ref=e96]:
+                  - img [ref=e97]
+                  - paragraph [ref=e102]: Drilldown
+              - 'button "Expand section: Drilldown" [ref=e104] [cursor=pointer]':
+                - img [ref=e105]
+          - listitem [ref=e107]:
+            - generic [ref=e108]:
+              - link "Alerting" [ref=e111] [cursor=pointer]:
+                - /url: /alerting
+                - generic [ref=e113]:
+                  - img [ref=e114]
+                  - paragraph [ref=e116]: Alerting
+              - 'button "Expand section: Alerting" [ref=e118] [cursor=pointer]':
+                - img [ref=e119]
+          - listitem [ref=e121]:
+            - generic [ref=e122]:
+              - link "Connections" [ref=e125] [cursor=pointer]:
+                - /url: /connections
+                - generic [ref=e127]:
+                  - img [ref=e128]
+                  - paragraph [ref=e130]: Connections
+              - 'button "Expand section: Connections" [ref=e132] [cursor=pointer]':
+                - img [ref=e133]
+          - listitem [ref=e135]:
+            - generic [ref=e136]:
+              - link "Administration" [ref=e139] [cursor=pointer]:
+                - /url: /admin
+                - generic [ref=e141]:
+                  - img [ref=e142]
+                  - paragraph [ref=e144]: Administration
+              - 'button "Expand section: Administration" [ref=e146] [cursor=pointer]':
+                - img [ref=e147]
+    - banner [ref=e149]:
+      - generic [ref=e150]:
+        - generic [ref=e151]:
+          - navigation "Breadcrumbs" [ref=e152]:
+            - list [ref=e153]:
+              - listitem [ref=e154]:
+                - link "Dashboards" [ref=e155] [cursor=pointer]:
+                  - /url: /dashboards
+                - img [ref=e157]
+              - listitem [ref=e159]:
+                - generic "Purchase Analytics - Real-Time Flash Sales" [ref=e160]
+          - button "Mark \"Purchase Analytics - Real-Time Flash Sales\" as favorite" [ref=e161] [cursor=pointer]:
+            - img [ref=e162]
+        - generic [ref=e164]:
+          - generic [ref=e166]:
+            - img [ref=e168]
+            - button "Search..." [ref=e170] [cursor=pointer]
+            - generic [ref=e172]: ctrl+k
+          - button "New" [ref=e173] [cursor=pointer]:
+            - img [ref=e174]
+            - img [ref=e176]
+          - button "Help" [ref=e179] [cursor=pointer]:
+            - img [ref=e180]
+          - button "Profile" [ref=e183] [cursor=pointer]:
+            - img "User avatar" [ref=e184]
+    - main [ref=e187]:
+      - log [ref=e188]
+      - generic [ref=e191]:
+        - generic [ref=e193]:
+          - generic [ref=e194]:
+            - generic [ref=e195]:
+              - generic [ref=e196]:
+                - button "Move 3h backward" [ref=e197] [cursor=pointer]:
+                  - img [ref=e198]
+                - 'button "Time range selected: Last 6 hours" [ref=e200] [cursor=pointer]':
+                  - img [ref=e201]
+                  - generic [ref=e205]: Last 6 hours
+                  - img [ref=e206]
+                - button "Move time range forwards" [ref=e208] [cursor=pointer]:
+                  - img [ref=e209]
+                - button "Zoom out time range" [ref=e211] [cursor=pointer]:
+                  - img [ref=e212]
+              - generic [ref=e214]:
+                - button "Refresh" [ref=e318] [cursor=pointer]:
+                  - img [ref=e319]
+                  - generic [ref=e321]: Refresh
+                - button "Auto refresh turned off. Choose refresh time interval" [ref=e218] [cursor=pointer]:
+                  - img [ref=e219]
+            - generic [ref=e221]:
+              - generic [ref=e222]:
+                - button "Copy link" [ref=e223] [cursor=pointer]:
+                  - img [ref=e224]
+                  - generic [ref=e226]: Share
+                - button "Share" [ref=e227] [cursor=pointer]:
+                  - img [ref=e228]
+              - generic [ref=e391]:
+                - button "Save" [ref=e392] [cursor=pointer]:
+                  - generic [ref=e393]: Save
+                - button "More save options" [ref=e394] [cursor=pointer]:
+                  - img [ref=e395]
+              - button "Exit edit mode" [active] [ref=e397] [cursor=pointer]:
+                - img [ref=e398]
+                - generic [ref=e233]: Exit edit
+          - button "Add variable" [ref=e402] [cursor=pointer]:
+            - img [ref=e403]
+        - generic [ref=e234]:
+          - generic [ref=e236]:
+            - generic [ref=e239]:
+              - generic [ref=e240]:
+                - region "Purchase Events Over Time" [ref=e245]:
+                  - heading "Purchase Events Over Time" [level=2] [ref=e248]
+                  - list [ref=e338]:
+                    - listitem [ref=e339]:
+                      - generic [ref=e341]:
+                        - button "Edit color for events" [ref=e342] [cursor=pointer]
+                        - button "All series selected" [ref=e343] [cursor=pointer]: events
+                    - listitem [ref=e344]:
+                      - generic [ref=e346]:
+                        - button "Edit color for revenue" [ref=e347] [cursor=pointer]
+                        - button "All series selected" [ref=e348] [cursor=pointer]: revenue
+                - img [ref=e406]
+              - generic [ref=e250]:
+                - region "Top Products by Revenue" [ref=e255]:
+                  - generic [ref=e256]:
+                    - button "Panel status" [ref=e350] [cursor=pointer]:
+                      - img [ref=e351]
+                    - heading "Top Products by Revenue" [level=2] [ref=e258]
+                  - generic [ref=e354]: No data
+                - img [ref=e409]
+              - generic [ref=e260]:
+                - region "Total Events" [ref=e265]:
+                  - generic [ref=e266]:
+                    - button "Panel status" [ref=e356] [cursor=pointer]:
+                      - img [ref=e357]
+                    - heading "Total Events" [level=2] [ref=e268]
+                  - generic [ref=e360]: No data
+                - img [ref=e412]
+              - generic [ref=e270]:
+                - region "Total Revenue" [ref=e275]:
+                  - generic [ref=e276]:
+                    - button "Panel status" [ref=e362] [cursor=pointer]:
+                      - img [ref=e363]
+                    - heading "Total Revenue" [level=2] [ref=e278]
+                  - generic [ref=e370]: No data
+                - img [ref=e415]
+              - generic [ref=e280]:
+                - region "Unique Customers" [ref=e285]:
+                  - generic [ref=e286]:
+                    - button "Panel status" [ref=e372] [cursor=pointer]:
+                      - img [ref=e373]
+                    - heading "Unique Customers" [level=2] [ref=e288]
+                  - generic [ref=e380]: No data
+                - img [ref=e418]
+              - generic [ref=e290]:
+                - region "Total Units Sold" [ref=e295]:
+                  - generic [ref=e296]:
+                    - button "Panel status" [ref=e382] [cursor=pointer]:
+                      - img [ref=e383]
+                    - heading "Total Units Sold" [level=2] [ref=e298]
+                  - generic [ref=e390]: No data
+                - img [ref=e421]
+            - generic [ref=e424]:
+              - button "Add panel" [ref=e425] [cursor=pointer]:
+                - img [ref=e426]
+                - generic [ref=e428]: Add panel
+              - button "Group panels" [ref=e429] [cursor=pointer]:
+                - img [ref=e430]
+                - generic [ref=e432]: Group panels
+          - generic [ref=e302]:
+            - generic [ref=e433]:
+              - button "Add" [ref=e434] [cursor=pointer]:
+                - img [ref=e436]
+              - button "Options" [ref=e438] [cursor=pointer]:
+                - img [ref=e440]
+              - button "Give feedback on the new dashboard editing experience" [ref=e442] [cursor=pointer]:
+                - img [ref=e444]
+              - button "Code" [ref=e446] [cursor=pointer]:
+                - img [ref=e448]
+            - generic [ref=e303]:
+              - button "Export" [ref=e304] [cursor=pointer]:
+                - img [ref=e306]
+              - button "Outline" [ref=e308] [cursor=pointer]:
+                - img [ref=e310]
+            - button "Undock" [ref=e450] [cursor=pointer]:
+              - img [ref=e314]
+  - generic [ref=e316]:
+    - img
+    - tooltip "Exit edit mode" [ref=e451]

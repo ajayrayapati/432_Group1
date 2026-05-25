@@ -1,0 +1,35 @@
+2026/05/25 13:28:41 Initializing processor...
+2026/05/25 13:28:41 Kafka: localhost:9092 | Redis: localhost:6379 | ClickHouse: localhost:9000
+2026/05/25 13:28:41 Starting purchase event processor...
+2026/05/25 13:28:41 Consuming from purchase_events topic...
+2026/05/25 13:28:45 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:28:46 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:28:46 Processed: 2 events | Errors: 0 | Duplicates: 0 | Dedup cache: 2
+2026/05/25 13:28:47 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:28:48 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:28:49 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:28:50 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:28:51 Processed: 7 events | Errors: 0 | Duplicates: 0 | Dedup cache: 7
+2026/05/25 13:28:51 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:28:52 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:28:53 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:28:54 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:28:55 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:28:56 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:28:56 Processed: 12 events | Errors: 0 | Duplicates: 0 | Dedup cache: 12
+2026/05/25 13:28:57 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:28:58 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:28:59 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:29:00 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:29:01 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:29:01 Processed: 17 events | Errors: 0 | Duplicates: 0 | Dedup cache: 17
+2026/05/25 13:29:02 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:29:03 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:29:04 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:29:05 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:29:06 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:29:06 Processed: 22 events | Errors: 0 | Duplicates: 0 | Dedup cache: 22
+2026/05/25 13:29:07 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:29:08 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:29:09 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
+2026/05/25 13:29:10 Flushed 1 events to ClickHouse bronze_db.purchase_events_raw
